@@ -77,7 +77,7 @@ thoi_gian: "Tháng 12/2026"
 
 ## 4. Văn phong khoa học, chống spoil & trung thực thực nghiệm
 - **Không dùng `—`** trong câu văn/bảng; hạn chế tối đa `(...)` (chỉ giữ giải thích lần đầu từ Chương 1 của từ viết tắt thật sự, số công thức `(X.Y)`, trích dẫn `[n]`, và đơn vị ở tiêu đề cột bảng).
-- **Bảng `THUẬT NGỮ VIẾT TẮT`:** chỉ đưa từ viết tắt thật sự (`AI`, `API`, `CNN`...); bỏ qua từ bán viết tắt (`TinyML`, `Edge AI`) và từ nguyên dạng (`Z-score`, `FlatBuffer`).
+- **Bảng `THUẬT NGỮ VIẾT TẮT`:** chỉ đưa từ viết tắt thật sự (`AI`, `API`, `CNN`...); bỏ qua từ bán viết tắt và từ nguyên dạng.
 - **Chữ `"đồ án"`:** chỉ dùng từ `LỜI MỞ ĐẦU` trở về trước; trong Chương 1–N dùng *"nghiên cứu này"*, *"hệ thống"*, *"mục này"*.
 - **Ngân sách trang nội dung (tính từ `LỜI MỞ ĐẦU` trở đi):** nhóm **2 thành viên `70–90` trang**; nhóm **3 thành viên `80–100` trang**.
 - **Chống spoil & phân vai:**

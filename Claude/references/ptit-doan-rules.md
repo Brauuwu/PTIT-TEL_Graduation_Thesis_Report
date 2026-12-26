@@ -97,13 +97,13 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
 ### 4.1. Quy tắc câu chữ & ngoặc đơn
 1. **Không dùng dấu gạch ngang dài (`—`, `--`)** trong văn xuôi hay ô bảng; thay bằng dấu phẩy, chấm phẩy hoặc tách câu rõ ràng.
 2. **Hạn chế tối đa chú thích ngoặc đơn `(...)`**: chỉ cho phép cho:
-   - Giải thích **lần đầu xuất hiện** (tính từ Chương 1) của từ viết tắt thật sự, ví dụ `IoT (Internet of Things)`. Từ lần sau chỉ viết `IoT`. Không mở rộng lại ở các dòng in đậm đã giải thích, và bỏ qua các từ bán viết tắt như `TinyML`, `Edge AI`.
+   - Giải thích **lần đầu xuất hiện** (tính từ Chương 1) của từ viết tắt thật sự, ví dụ `IoT (Internet of Things)`. Từ lần sau chỉ viết `IoT`. Không mở rộng lại ở các dòng in đậm đã giải thích, và bỏ qua các từ bán viết tắt.
    - Số hiệu công thức `(X.Y)`, trích dẫn `[n]`, hoặc đơn vị ở tiêu đề cột bảng `(%)`, `(dBm)`.
 3. **Bảng `THUẬT NGỮ VIẾT TẮT`:** 3 cột chuẩn `Từ viết tắt | Tiếng Anh | Tiếng Việt`, xếp ABC. **Chỉ đưa các từ viết tắt thật sự** (`AI`, `API`, `CNN`, `CRC`, `MCU`...); không đưa thuật ngữ nguyên dạng (`Z-score`, `FlatBuffer`, `Softmax`, `ReLU`).
 4. **Từ `"đồ án"`:** chỉ dùng từ `LỜI MỞ ĐẦU` trở về trước; trong Chương 1–N dùng *"nghiên cứu này"*, *"hệ thống"*, *"mục này"*.
 5. **Hạn chế song ngữ tràn lan & câu quá dài:** nếu thuật ngữ tiếng Việt đã phổ biến thì dùng thẳng tiếng Việt; thuật ngữ chưa phổ biến thì giữ tiếng Anh. Tách nhỏ câu gộp 3–4 tiêu chí đánh giá thành các câu ngắn rành mạch.
 6. **Quy ước con số & đơn vị:**
-   - **Thống nhất 1 kiểu phân cách hàng nghìn** trong toàn bộ báo cáo (không trộn lẫn `21.600` và `3000`); số thập phân tiếng Việt dùng **dấu phẩy `,`** (`88,99%`, `0,3097`).
+   - **Thống nhất 1 kiểu phân cách hàng nghìn** trong toàn bộ báo cáo (không trộn lẫn kiểu `10.000` và `10000`); số thập phân tiếng Việt dùng **dấu phẩy `,`** (`88,5%`, `0,31`).
    - Quy đổi đơn vị tránh số quá lớn khi phù hợp (`byte` hàng nghìn → `KB`, `μs` hàng nghìn → `ms`).
 
 ### 4.2. Thuật ngữ kỹ thuật dễ nhầm & tiết chế khẳng định tuyệt đối

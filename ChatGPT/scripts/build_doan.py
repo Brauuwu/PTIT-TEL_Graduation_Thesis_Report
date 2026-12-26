@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 build_doan.py — Chuyển Markdown (kèm YAML front matter) thành Đồ án tốt nghiệp PTIT (.docx)
-dựa trên template ptit-doan-template.docx (chuẩn V23).
+dựa trên template ptit-doan-template.docx.
 """
 
 import copy

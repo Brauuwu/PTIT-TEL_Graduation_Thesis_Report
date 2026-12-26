@@ -31,7 +31,7 @@ TABLE_HEADER_UNITS = {
 }
 
 NON_ACRONYM_ENTRIES = {
-    'z-score', 'flatbuffer', 'softmax', 'relu', 'tinyml', 'edge ai',
+    'z-score', 'flatbuffer', 'softmax', 'relu',
     'dropout', 'batchnorm', 'sigmoid', 'tanh',
 }
 
