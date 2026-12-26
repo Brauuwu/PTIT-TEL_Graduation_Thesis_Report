@@ -21,7 +21,7 @@ Hỗ trợ 2 chế độ trình bày chuẩn Học viện Công nghệ Bưu chí
 **KHÔNG được tạo mới, viết nội dung hay chỉnh sửa file `.docx` trước khi người dùng trả lời (hoặc xác nhận theo gợi ý mặc định).** Hỏi ngắn gọn dưới dạng **đề xuất `(Recommended)`** cho 3 nhóm sau:
 
 1. **Quy định trình bày:** chế độ (`do-an` / `tieu-luan`), cỡ chữ nội dung và bảng (mặc định **`13 pt`**), giãn dòng (`1.2x`), giãn đoạn (`before/after 3 pt`), kiểu đánh số hàng nghìn (`có chấm` hay `không chấm`), giữ nguyên tên chương đã duyệt / `Header/Footer` / `Section Breaks` / ảnh gốc, xuất tệp mới hay ghi đè.
-2. **Cấu trúc chương và đề mục:** xác nhận danh sách các chương, mục lớn sẽ có trong báo cáo *(nếu người dùng chưa có đề cương/cấu trúc thì tạm thời bỏ qua để dùng khung chuẩn 3 chương hoặc gợi ý sau)*.
+2. **Cấu trúc chương, đề cương và mục lục nội dung *(bắt buộc khi viết mới)*:** đóng vai **giảng viên hướng dẫn nghiêm khắc** — **yêu cầu người dùng cung cấp đề cương rõ ràng và mục lục chi tiết** (các chương, mục `X.Y`, tiểu mục `X.Y.Z`) trước khi viết bất kỳ nội dung nào. Sau khi nhận được, **rà soát và đề xuất chỉnh sửa tên các heading** cho đúng chuẩn (cỡ `13 pt` in đậm đứng, ngắn gọn súc tích, **không có chữ `"và"`, không dấu ngoặc, không chứa từ ngữ/số liệu đặc trưng**, không lạm dụng `Heading 4`, không lặp/chồng chéo ý giữa các chương, không spoil nội dung mục sau, đúng thuật ngữ chuyên ngành Điện tử Viễn thông) và chờ người dùng chốt. *(Chỉ tạm bỏ qua bước này nếu người dùng đang gửi `.docx` có sẵn để sửa lỗi kỹ thuật/văn phong.)*
 3. **Thông tin đầu vào / nhận xét cần sửa:**
    - **Khi tạo mới:** thông tin hành chính (tên đề tài, Khoa/Bộ môn, nhóm, danh sách SV + MSV + lớp, GVHD, ngày giao/nộp, bảng từ viết tắt).
    - **Khi chỉnh sửa `.docx` có sẵn:** xác nhận đọc toàn bộ nhận xét nhúng (`word/comments.xml`), tệp nhận xét đi kèm hoặc các vị trí cụ thể cần điều chỉnh.
@@ -61,7 +61,7 @@ Quy trình bắt buộc:
 
 ## 3. Nguyên tắc cốt lõi (chi tiết tại `references/ptit-doan-rules.md`)
 
-- **Bảng & Caption:** bảng không tô màu, viền đen `#000000`, AutoFit hợp lý, giữ **13 pt**; caption **13 pt** nghiêng, cuối có dấu `.`, không gắn `[n]` cho hình tự vẽ/chụp thực tế.
+- **Bảng, Ảnh & Caption:** bảng không tô màu, viền đen `#000000`, AutoFit hợp lý, giữ **13 pt**; căn chỉnh ảnh và bảng để **tránh thừa quá nhiều dòng trống ở cuối trang** *(ngoại trừ ngắt trang sang section mới)*; caption **13 pt** nghiêng, cuối có dấu `.`; hình/bảng tự vẽ hoặc tự đo **không gắn `[n]`**, còn hình/bảng lấy số liệu từ tài liệu có sẵn **bắt buộc gắn `[n]`**.
 - **Công thức:** định dạng OMML Equation; chỉ đánh số `#(X.Y)` cho công thức tổng quát (không đánh số thay số); phân tách Công thức/Bảng/Hình bằng 1–2 đoạn văn.
 - **Ngân sách trang nội dung (từ `LỜI MỞ ĐẦU` trở đi):** nhóm **2 thành viên `70–90` trang**; nhóm **3 thành viên `80–100` trang**.
 - **Chống spoil & thuật ngữ:** `QUY TẮC ĐẠO ĐỨC` viết tổng quát (không nêu tên SV, số liệu hay công nghệ cụ thể); mỗi chương có đoạn dẫn nhập ngắn; sơ đồ kiến trúc khớp 100% mô tả/bảng tham số/code.

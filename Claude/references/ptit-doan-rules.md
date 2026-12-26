@@ -41,10 +41,11 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
   - Cỡ chữ: **13 pt** (`w:sz="26"`).
   - Giãn dòng: **1.2x** (`w:line="288"`, `w:lineRule="auto"`), giãn cách đoạn **`before=3 pt`** (`w:before="60"`) và **`after=3 pt`** (`w:after="60"`).
   - Căn đều hai bên (`justify` / `both`), mọi đoạn văn thường in đứng bắt buộc **thụt đầu dòng `1,0 cm`** (`w:firstLine="567"`).
-  - Danh sách gạch đầu dòng (bullet) đồng bộ cỡ chữ **13 pt**.
+  - **Hạn chế lạm dụng bullet (gạch đầu dòng):** ưu tiên trình bày thành đoạn văn hoàn chỉnh, mạch lạc; chỉ dùng bullet khi thật sự cần liệt kê các mục ngắn song song. Danh sách gạch đầu dòng (nếu dùng) đồng bộ cỡ chữ **13 pt**.
   - Các dòng tiêu đề ý nhỏ **in đậm** trong văn bản (không phải Heading) **không thụt đầu dòng** (`firstLine = 0`).
 - **Hệ thống đề mục (`Heading1`, `Heading2`, `Heading3`):**
   - Cùng cỡ chữ **13 pt**, **in đậm đứng** (không nghiêng), không lạm dụng `Heading 4` làm rối Mục lục.
+  - **Quy tắc đặt tên đề mục:** ngắn gọn, súc tích; **không được xuất hiện chữ `"và"`**, **không dùng các dấu ngoặc** (`()`, `[]`), và **không chứa từ ngữ thể hiện đặc trưng/số liệu cụ thể** (con số định lượng, đơn vị đo, kết quả so sánh).
   - `Heading1`: `CHƯƠNG X: TÊN CHƯƠNG` (in hoa, căn giữa, ngắt section để Header phải cập nhật tên chương).
   - `Heading2`: `X.Y. Tên mục`; `Heading3`: `X.Y.Z. Tên tiểu mục`.
 - **Header & Footer (từ `LỜI CẢM ƠN` trở đi):** bảng 2 cột không viền bao ngoài, chỉ kẻ **đường đôi** cạnh dưới Header và cạnh trên Footer; chữ 12 pt đậm nghiêng.
@@ -66,9 +67,10 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
 - **Thống nhất kiểu chữ caption:** mặc định chỉ **in nghiêng, không in đậm** (chỉ bold tiền tố `Hình X.Y.` nếu template Khoa bắt buộc).
 - `Hình X.Y. Tên hình.` đặt **dưới hình**; `Bảng X.Y. Tên bảng.` đặt **trên bảng** (`keepNext`).
 - **Cuối caption luôn có dấu chấm `.`**, viết ngắn gọn tránh xuống dòng, **không chèn chú thích `(...)`**, dùng chữ *"các"* thay vì ghi số lượng cụ thể dễ sai lệch (ví dụ *"Các tham số cấu hình..."*).
-- **Hình tự vẽ/chụp thực tế trong dự án:** **không gắn trích dẫn `[n]`** ở caption.
+- **Hình ảnh và Bảng biểu tự thực hiện** (tự vẽ, tự chụp, tự đo/tổng hợp): **không gắn trích dẫn `[n]`** ở caption. Nếu hình ảnh hoặc bảng **lấy lại hoặc sử dụng số liệu từ một tài liệu có sẵn**, **bắt buộc phải gắn trích dẫn `[n]`** đúng của tài liệu nguồn đó trong caption.
 
 ### 3.3. Hình vẽ, Sơ đồ & Biểu đồ
+- **Tránh thừa quá nhiều dòng trống ở cuối trang:** căn chỉnh kích thước ảnh và bảng hợp lý (scale ảnh, bố trí lại vị trí đoạn dẫn hoặc `keepNext`) để mỗi trang được lấp đầy cân đối, **ngoại trừ trường hợp ngắt trang sang section mới** (không can thiệp phá vỡ `Section Breaks`).
 - Phóng đủ lớn (`10–15 cm` ngang với biểu đồ nhiều nhãn), giữ đúng tỷ lệ gốc, khống chế chiều cao (`<= 12–13 cm` với sơ đồ dọc) để không bị đẩy sang trang sau làm trống nửa trang trước.
 - Sơ đồ kiến trúc (`drawio` / vector): cỡ chữ tương đương **24–30 px**, ô thoáng cách nhau rõ ràng, mũi tên **không xuyên hộp / không đè chữ**, không chú thích rườm rà.
 - Biểu đồ kết quả (`matplotlib` / notebook): bỏ tiêu đề tổng thừa hoặc đánh giá trước kết quả trong plot; **đồng bộ ngôn ngữ tiếng Việt** và **dấu thập phân `,`** giữa biểu đồ và văn bản báo cáo.
@@ -129,7 +131,12 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
 | `chọn kênh tối ưu` (cho quy tắc kinh nghiệm hậu kiểm) | `chọn kênh theo quy tắc kinh nghiệm` / `điểm số tổ hợp` |
 
   - **Nhất quán giữa các lớp/giao thức/phần cứng:** phân biệt rõ vai trò từng tầng trong hệ thống (ví dụ tầng vật lý/chuyển tiếp gói với tầng MAC/máy chủ mạng, hoặc khối tương tự/RF với khối số/FPGA), không gộp nhầm chức năng khi mô tả.
-  - **Nhất quán tên gọi các thuật ngữ song song:** ví dụ thống nhất 1 cách gọi duy nhất cho `SNR` (*tỷ số tín hiệu trên nhiễu* hoặc *tỷ số tín hiệu trên tạp âm*), phân biệt *băng thông kênh* với *tốc độ dữ liệu*, phân biệt *nhảy tần* với *chọn/chuyển kênh*, giữ đúng tên viết tắt chuẩn quốc tế.
+  - **Lưu ý thuật ngữ cho các lĩnh vực khác trong ngành Điện tử – Viễn thông:**
+    - *Vô tuyến / RF / Anten:* dùng đúng *"hệ số phản xạ"* (`S11`), *"độ lợi anten"* (`Gain`), *"tổn hao đường truyền"* (`Path Loss`), *"băng thông trở kháng"*; không nhầm *"công suất phát"* với *"cường độ tín hiệu thu"*.
+    - *Thông tin quang:* dùng *"suy hao sợi quang"* (`dB/km`), *"tán sắc sắc thể"*, *"tỷ lệ lỗi bit"* (`BER`), *"công suất quang thu"*; tránh gọi *"tốc độ truyền"* là *"băng thông"*.
+    - *Xử lý tín hiệu số (DSP):* phân biệt *"tần số lấy mẫu"* với *"tốc độ ký hiệu"*, *"biến đổi Fourier nhanh"* (`FFT`), *"lọc thông thấp / thông dải"*; không dùng *"nhiễu"* lẫn lộn với *"tạp âm"* trong cùng báo cáo.
+    - *Vi điện tử / FPGA / Nhúng:* dùng *"vi điều khiển"* (`MCU`) hoặc *"vi mạch lập trình được"* (`FPGA`), không gọi chung là *"vi xử lý"*; dùng *"tài nguyên phần tử logic"* (`LUT/FF`), *"bộ nhớ tĩnh"* (`SRAM`), *"chu kỳ xung nhịp"*, *"độ trễ thực thi"*.
+    - *Mạng truyền thông:* phân biệt rõ *"thông lượng"* (`throughput`) với *"tốc độ dữ liệu"* (`data rate`), *"độ trễ đầu cuối"* với *"thời gian truyền gói"*, *"chuyển mạch gói"* với *"chuyển mạch kênh"*.
 
 ### 4.3. Trung thực thực nghiệm & Minh bạch nguồn gốc số liệu
 - **Chống rò rỉ dữ liệu (Data Leakage):** dữ liệu chuỗi thời gian / đo kiểm phải chia `Train/Val/Test` **theo phiên đo, kịch bản độc lập hoặc khối thời gian nối tiếp**, tuyệt đối không trộn ngẫu nhiên các cửa sổ trượt chồng lấp.
@@ -149,7 +156,7 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
 
 1. **Hỏi xác nhận dưới dạng đề xuất `(Recommended)` trước khi thực thi** *(không tự ý gen hoặc sửa file khi chưa có phản hồi)*:
    - **Quy định trình bày:** chế độ (`do-an` / `tieu-luan`), cỡ chữ nội dung và bảng (`13 pt`), giãn dòng (`1.2x`), giãn đoạn (`before/after 3 pt`), quy ước hàng nghìn, giữ nguyên ảnh gốc / `Header/Footer` / `Section Breaks` / tên chương đã duyệt, xuất bản mới hay ghi đè.
-   - **Cấu trúc chương và đề mục:** hỏi báo cáo gồm những chương, đề mục nào *(nếu người dùng chưa có thì tạm thời bỏ qua)*.
+   - **Cấu trúc chương, đề cương và mục lục nội dung *(vai trò giảng viên hướng dẫn nghiêm khắc)*:** **bắt buộc yêu cầu người dùng nộp đề cương rõ ràng và mục lục chi tiết** (các chương, mục `X.Y`, tiểu mục `X.Y.Z`) trước khi tiến hành viết. Rà soát và **đề xuất chỉnh sửa tên các heading** cho đúng chuẩn (in đậm đứng `13 pt`, súc tích, **không có chữ `"và"`, không dấu ngoặc, không chứa từ ngữ/số liệu đặc trưng**, không lạm dụng `Heading 4`, không chồng chéo giữa các chương, không spoil kết quả mục sau, chuẩn thuật ngữ) rồi chờ người dùng duyệt. *(Chỉ tạm bỏ qua nếu chỉ chỉnh sửa văn phong/lỗi kỹ thuật trên file `.docx` đã duyệt cấu trúc.)*
    - **Thông tin điền báo cáo hoặc nhận xét cần sửa:** thu thập thông tin hành chính cần điền (nếu tạo mới) hoặc yêu cầu cung cấp/xác nhận nhận xét trong `.docx` (`word/comments.xml`) và các vị trí cần điều chỉnh (nếu chỉnh sửa).
 2. **Khảo sát & đọc nhận xét:** kiểm tra toàn bộ comment nhúng (`word/comments.xml`) và tệp nhận xét đi kèm; **chọn lọc góp ý đúng về kỹ thuật, loại bỏ góp ý sai hoặc không phù hợp**.
 3. **Đồng bộ nguồn dữ liệu:** đối chiếu mã nguồn, script vẽ hình và notebook trước khi sửa số liệu/bảng/sơ đồ. Nếu hình hoặc bảng thay đổi số liệu thì **cập nhật đồng bộ script Python và cell notebook** liên quan.
