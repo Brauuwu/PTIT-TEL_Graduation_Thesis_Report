@@ -1,6 +1,8 @@
 # Quy chuẩn Đồ án Tốt nghiệp PTIT, Văn phong Khoa học & Kiểm định
 
-Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận xét và kiểm định học thuật cho chế độ **`do-an`** (*Đồ án tốt nghiệp Đại học*, Học viện Công nghệ Bưu chính Viễn thông), được tổng hợp và hoàn thiện từ thực tiễn chuẩn hóa, phản biện và nghiệm thu đồ án qua nhiều vòng rà soát.
+Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận xét và kiểm định học thuật cho chế độ **`do-an`** (*Đồ án tốt nghiệp Đại học*, Học viện Công nghệ Bưu chính Viễn thông), **áp dụng chung cho mọi lĩnh vực trong ngành Điện tử Viễn thông** (vô tuyến/RF/anten, thông tin quang, xử lý tín hiệu số DSP, vi điện tử/FPGA, hệ thống nhúng, mạng truyền thông, IoT và học máy tại biên).
+
+> **Áp dụng cho `tieu-luan`:** Chế độ `tieu-luan` **đồng bộ cùng quy cách trình bày như `do-an`** (`Times New Roman 13 pt` kể cả bảng và `Heading 1–3`, giãn dòng `1.2x`, `before/after 3 pt`, thụt đầu dòng `1,0 cm`, lề Trái `3 cm` / Phải-Trên-Dưới `2 cm`, `Hình X.Y.` dưới hình / `Bảng X.Y.` trên bảng, đánh số `1.` / `[n]` tăng dần, cùng toàn bộ quy tắc ở **Mục 3** và **Mục 4**), chỉ gọn hơn ở phần bìa/hành chính (1 bìa có khung, không cần gáy sách hay hồ sơ đề cương).
 
 ---
 
@@ -22,7 +24,10 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
   - Chương cơ sở/thiết kế (thường Chương 2) giữ nguyên lý, công thức đặc trưng, thiết kế phần cứng/phần mềm và nguyên tắc kịch bản; Chương thực nghiệm (thường Chương 3) tập trung cấu hình thực dùng, số tham số, sơ đồ bố trí đo thực tế và kết quả — **tránh lặp lại nguyên văn** sơ đồ thực địa và bảng thông số đo giữa hai chương.
   - Rút gọn mô tả chi tiết lập trình nội bộ (tên biến cục bộ, mutex, regex, thao tác giao diện web) — giữ thông số ảnh hưởng trực tiếp tới khả năng tái lập, phần còn lại đưa xuống Phụ lục nếu cần.
 - **`Kết luận chương X` vs `KẾT LUẬN` cuối:** mỗi chương kết thúc bằng **đúng 1 đoạn văn duy nhất**. Phân vai rõ: `Kết luận chương` tóm tắt việc triển khai và phát hiện chính của chương rồi dẫn chuyển; `KẾT LUẬN` cuối tổng hợp kết quả, hạn chế và hướng phát triển (tránh chép nguyên xi toàn bộ câu chữ giống nhau).
-- **Ngân sách trang nội dung:** kiểm soát độ dài phần nội dung chính (`Chương 1`–`Chương 3`, thường 70–80 trang hoặc theo yêu cầu Khoa) mà vẫn giữ các tiểu mục cân đối, không quá sơ sài và không lan man.
+- **Ngân sách trang nội dung (tính từ trang `LỜI MỞ ĐẦU` trở đi):**
+  - Nhóm **2 thành viên:** **`70–90` trang**.
+  - Nhóm **3 thành viên:** **`80–100` trang**.
+  - Luôn giữ các tiểu mục cân đối, không quá sơ sài và không lan man.
 - **Bảo toàn cấu trúc bản đã duyệt:** khi chỉnh sửa `.docx` có sẵn, **giữ nguyên tên chương đã duyệt**, **Header/Footer**, và **Section Breaks** trừ khi người dùng yêu cầu đổi rõ ràng.
 
 ---
@@ -54,10 +59,10 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
 - Dùng chế độ **AutoFit hợp lý** (không chỉ cứng *AutoFit to Window* nếu làm cột hẹp lệch). Tránh gộp cột (`colspan`) sai khiến tiêu đề con lệch sang trái.
 - Bật `cantSplit` cho mọi hàng, `tblHeader` cho hàng tiêu đề, và `keepNext` cho các hàng `0 .. N-2` (bảng `<= 18` hàng) để gói gọn bảng trên **1 trang**.
 - **Không tạo bảng tóm tắt trùng lặp** số liệu đã có trong bảng chi tiết.
-- Tiêu đề cột ngắn gọn, không chứa ký tự đặc biệt thừa; chỉ dùng ngoặc đơn ghi **đơn vị ở hàng tiêu đề cột** như `PDR (%)`, `RSSI (dBm)`, `Kích thước (Byte)`, `Độ trễ (ms)` — không nhét giải thích dài dòng trong ô nội dung.
+- Tiêu đề cột ngắn gọn, không chứa ký tự đặc biệt thừa; chỉ dùng ngoặc đơn ghi **đơn vị ở hàng tiêu đề cột** như `PDR (%)`, `RSSI (dBm)`, `Tần số (GHz)`, `Độ trễ (ms)`, `Công suất (mW)`, `BER`, `Kích thước (Byte)` — không nhét giải thích dài dòng trong ô nội dung.
 
 ### 3.2. Caption Hình và Bảng
-- Dùng riêng style `Hình` và `Bảng` (`12 pt`, **in nghiêng**, căn giữa) để Word tự cập nhật Danh mục (`TOC \h \z \t "Hình,1"` và `Bảng,1`).
+- Dùng riêng style `Hình` và `Bảng` (**`13 pt`**, **in nghiêng**, căn giữa) để Word tự cập nhật Danh mục (`TOC \h \z \t "Hình,1"` và `Bảng,1`).
 - **Thống nhất kiểu chữ caption:** mặc định chỉ **in nghiêng, không in đậm** (chỉ bold tiền tố `Hình X.Y.` nếu template Khoa bắt buộc).
 - `Hình X.Y. Tên hình.` đặt **dưới hình**; `Bảng X.Y. Tên bảng.` đặt **trên bảng** (`keepNext`).
 - **Cuối caption luôn có dấu chấm `.`**, viết ngắn gọn tránh xuống dòng, **không chèn chú thích `(...)`**, dùng chữ *"các"* thay vì ghi số lượng cụ thể dễ sai lệch (ví dụ *"Các tham số cấu hình..."*).
@@ -68,7 +73,7 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
 - Sơ đồ kiến trúc (`drawio` / vector): cỡ chữ tương đương **24–30 px**, ô thoáng cách nhau rõ ràng, mũi tên **không xuyên hộp / không đè chữ**, không chú thích rườm rà.
 - Biểu đồ kết quả (`matplotlib` / notebook): bỏ tiêu đề tổng thừa hoặc đánh giá trước kết quả trong plot; **đồng bộ ngôn ngữ tiếng Việt** và **dấu thập phân `,`** giữa biểu đồ và văn bản báo cáo.
 - **Không chèn ảnh chụp màn hình code dài** làm loãng Danh mục hình vẽ (ưu tiên tóm lược dạng khối mã nguồn gọn hoặc đưa xuống Phụ lục).
-- **Khớp tuyệt đối sơ đồ ↔ văn bản ↔ bảng ↔ mã nguồn:** mọi lớp mạng nơ-ron (`Dense`, `Conv1D`, `SeparableConv1D`, `BatchNorm`, `MaxPool`, `ResBlock`, `GRU`), số tham số và sơ đồ hệ thống trên hình phải khớp 100% với mô tả văn bản và code thực chạy.
+- **Khớp tuyệt đối sơ đồ ↔ văn bản ↔ bảng ↔ mã nguồn/mạch thiết kế:** mọi khối chức năng (mạch phần cứng, anten, bộ lọc, khối DSP, FPGA, giao thức truyền thông hay lớp mạng nơ-ron), thông số cấu hình và số tham số trên hình phải khớp 100% với mô tả văn bản và kết quả thực tế.
 - **Mọi Hình và Bảng đều phải có dẫn chiếu rõ ràng trong văn bản** (ví dụ *"như minh họa trên Hình 2.4"*). Không để hình/bảng mồ côi.
 
 ### 3.4. Công thức toán (`OMML Equation`)
@@ -123,14 +128,15 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
 | `tỷ số tín hiệu trên tạp âm` lẫn `... trên nhiễu` | Thống nhất **1 cách gọi duy nhất** toàn bài |
 | `chọn kênh tối ưu` (cho quy tắc kinh nghiệm hậu kiểm) | `chọn kênh theo quy tắc kinh nghiệm` / `điểm số tổ hợp` |
 
-*(Ghi chú bổ sung khi mô tả giao thức/phần cứng: phân biệt rõ vai trò **gateway** tầng vật lý/chuyển tiếp gói với **Network Server** tầng MAC/xác thực; phân biệt **nhảy tần** với **chuyển kênh/chọn kênh**; chuẩn hóa tên gọi đơn vị `ACK` = *"xác nhận"*, `CRC` = *"mã kiểm tra dư thừa chu kỳ"*, `FPort` = *"trường cổng xác định loại tải trọng trong khung LoRaWAN"*, `NLOS` = *"đường truyền không có tầm nhìn thẳng"*, `Wi-Fi` giữ tên chuẩn dựa trên IEEE 802.11.)*
+  - **Nhất quán giữa các lớp/giao thức/phần cứng:** phân biệt rõ vai trò từng tầng trong hệ thống (ví dụ tầng vật lý/chuyển tiếp gói với tầng MAC/máy chủ mạng, hoặc khối tương tự/RF với khối số/FPGA), không gộp nhầm chức năng khi mô tả.
+  - **Nhất quán tên gọi các thuật ngữ song song:** ví dụ thống nhất 1 cách gọi duy nhất cho `SNR` (*tỷ số tín hiệu trên nhiễu* hoặc *tỷ số tín hiệu trên tạp âm*), phân biệt *băng thông kênh* với *tốc độ dữ liệu*, phân biệt *nhảy tần* với *chọn/chuyển kênh*, giữ đúng tên viết tắt chuẩn quốc tế.
 
 ### 4.3. Trung thực thực nghiệm & Minh bạch nguồn gốc số liệu
 - **Chống rò rỉ dữ liệu (Data Leakage):** dữ liệu chuỗi thời gian / đo kiểm phải chia `Train/Val/Test` **theo phiên đo, kịch bản độc lập hoặc khối thời gian nối tiếp**, tuyệt đối không trộn ngẫu nhiên các cửa sổ trượt chồng lấp.
 - **Minh bạch nguồn gốc mọi con số và giả định:**
   - Phân biệt rõ **mô phỏng / phát lại dữ liệu đã thu thập** với **thực nghiệm vòng kín trên phần cứng**.
-  - Phân biệt **điểm số kinh nghiệm** (khi kết hợp hai đại lượng khác đơn vị như `dBm` và `dB`, nêu rõ công thức, trọng số và đại lượng nào chi phối) — không gọi là một đại lượng vật lý đồng nhất.
-  - Phân biệt **giá trị đánh dấu mất gói ở bước gán nhãn** (ví dụ `-1000`) với **ngưỡng nền đầu vào mô hình** (ví dụ `-120 dBm / -20 dB`).
+  - Phân biệt **chỉ số kinh nghiệm / hàm mục tiêu tổ hợp** (khi kết hợp hai đại lượng khác đơn vị như `dBm` và `dB`, nêu rõ công thức, trọng số và đại lượng nào chi phối) — không gọi là một đại lượng vật lý đồng nhất.
+  - Phân biệt **giá trị đánh dấu/phạt ở bước xử lý** (nếu có) với **ngưỡng nền đầu vào mô hình/hệ thống**.
   - Phân biệt **`Overall Accuracy`** (toàn mô hình đa lớp) với **`One-vs-Rest Accuracy`** (nhị phân từng lớp), không đánh đồng hai con số.
   - Phân biệt **độ trễ tham chiếu trên máy chủ Python** với **độ trễ thực đo trên vi điều khiển** (không suy diễn trực tiếp thứ tự nhanh/chậm giữa các mô hình phức tạp từ Python sang C++ nhúng).
   - Nêu rõ nguồn **ghép nhãn từ phiên đo tách biệt**, **khác khung giờ đo** (không quy toàn bộ chênh lệch cho riêng thuật toán), và giải thích công thức tính mọi số lượng mẫu dẫn xuất (ví dụ số chuỗi nhân số cửa sổ).

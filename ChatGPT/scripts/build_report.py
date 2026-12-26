@@ -36,11 +36,11 @@ from docx.shared import Cm, Pt, RGBColor
 
 # ----------------------------------------------------------------- cấu hình
 FONT = "Times New Roman"
-SIZE = 14
+SIZE = 13
 CAPTION_SIZE = 13
-MARGINS = dict(top=2, bottom=2, left=3, right=1.5)  # cm
-TEXT_WIDTH_CM = 21 - MARGINS["left"] - MARGINS["right"]  # 16.5 cm
-FIRST_LINE = 1.27  # cm
+MARGINS = dict(top=2, bottom=2, left=3, right=2)  # cm
+TEXT_WIDTH_CM = 21 - MARGINS["left"] - MARGINS["right"]  # 16.0 cm
+FIRST_LINE = 1.0  # cm
 MAX_IMG_CM = 15
 SCHOOL = "HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG"
 CHAPTER_FMT = "CHƯƠNG {n}: {title}"
@@ -76,7 +76,7 @@ def set_rfonts(rpr):
 
 
 def style_fmt(st, size=SIZE, bold=False, italic=False, align=J.JUSTIFY,
-              first_line=None, before=6, after=6, line=1.5,
+              first_line=None, before=3, after=3, line=1.2,
               page_break=False, keep_next=False, left=None):
     st.font.name = FONT
     st.font.size = Pt(size)

@@ -10,7 +10,7 @@ Hỗ trợ 2 chế độ trình bày chuẩn Học viện Công nghệ Bưu chí
 | Chế độ | Đối tượng | Font / Giãn dòng | Đánh số trang & Bìa | Tham khảo & Caption |
 | :--- | :--- | :--- | :--- | :--- |
 | **`do-an`** | Đồ án tốt nghiệp Đại học | Times New Roman **13 pt** (bảng & Heading 1–3 cùng **13 pt**), giãn dòng `1.2x`, `before/after 3 pt`, thụt dòng `1,0 cm` | Bìa cứng có gáy + Bìa phụ + Hồ sơ hành chính; La Mã (`i..`) ở Mở đầu giấy tờ; **Ả Rập bắt đầu từ `1` tại `LỜI MỞ ĐẦU`** | Đánh số `1.` / `[n]` tăng dần; `Hình X.Y.` (dưới hình), `Bảng X.Y.` (trên bảng), Header/Footer đường đôi |
-| **`tieu-luan`** *(mặc định)* | Tiểu luận, bài tập lớn, báo cáo thực hành | Times New Roman **14 pt**, giãn `1.5x`, thụt `1,27 cm` | 1 bìa có khung; nội dung đánh số từ `2` | APA 7 (A–Z); `Hình n:`, `Bảng n:` |
+| **`tieu-luan`** *(mặc định)* | Tiểu luận, bài tập lớn, báo cáo thực hành | Times New Roman **13 pt** (bảng & Heading 1–3 cùng **13 pt**), giãn dòng `1.2x`, `before/after 3 pt`, thụt dòng `1,0 cm` | 1 bìa có khung; nội dung đánh số từ `2` | Đánh số `1.` / `[n]` tăng dần; `Hình X.Y.` (dưới hình), `Bảng X.Y.` (trên bảng) |
 
 > **Bắt buộc đọc trước khi soạn hoặc chỉnh sửa chế độ `do-an`:** [references/ptit-doan-rules.md](references/ptit-doan-rules.md).
 
@@ -61,7 +61,8 @@ Quy trình bắt buộc:
 
 ## 3. Nguyên tắc cốt lõi (chi tiết tại `references/ptit-doan-rules.md`)
 
-- **Bảng & Caption:** bảng không tô màu, viền đen `#000000`, AutoFit hợp lý, giữ **13 pt**; caption 12 pt nghiêng, cuối có dấu `.`, không gắn `[n]` cho hình tự vẽ/chụp thực tế.
+- **Bảng & Caption:** bảng không tô màu, viền đen `#000000`, AutoFit hợp lý, giữ **13 pt**; caption **13 pt** nghiêng, cuối có dấu `.`, không gắn `[n]` cho hình tự vẽ/chụp thực tế.
 - **Công thức:** định dạng OMML Equation; chỉ đánh số `#(X.Y)` cho công thức tổng quát (không đánh số thay số); phân tách Công thức/Bảng/Hình bằng 1–2 đoạn văn.
+- **Ngân sách trang nội dung (từ `LỜI MỞ ĐẦU` trở đi):** nhóm **2 thành viên `70–90` trang**; nhóm **3 thành viên `80–100` trang**.
 - **Chống spoil & thuật ngữ:** `QUY TẮC ĐẠO ĐỨC` viết tổng quát (không nêu tên SV, số liệu hay công nghệ cụ thể); mỗi chương có đoạn dẫn nhập ngắn; sơ đồ kiến trúc khớp 100% mô tả/bảng tham số/code.
 - **Trung thực thực nghiệm:** chia `Train/Val/Test` theo phiên đo hoặc khối thời gian (chống Data Leakage); tách rõ *trên tập dữ liệu đã thu thập* vs *thực nghiệm phần cứng*, *Overall Accuracy* vs *One-vs-Rest Accuracy*, *độ trễ Python tham chiếu* vs *độ trễ trên chip*, *ngưỡng gán nhãn* vs *ngưỡng nền đầu vào*; tuyệt đối không bịa số liệu.
