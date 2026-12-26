@@ -139,10 +139,13 @@ Tài liệu này quy định chuẩn trình bày, biên tập, rà soát nhận 
 
 ---
 
-## 5. Quy trình chuẩn khi chỉnh sửa `.docx` có sẵn
+## 5. Quy trình bắt buộc trước khi tạo hoặc chỉnh sửa `.docx`
 
-1. **Khảo sát & đọc nhận xét:** kiểm tra toàn bộ comment nhúng (`word/comments.xml`) và tệp nhận xét đi kèm; **chọn lọc góp ý đúng về kỹ thuật, loại bỏ góp ý sai hoặc không phù hợp**.
-2. **Xác nhận ràng buộc trước khi sửa lớn:** hỏi ngắn gọn các điểm mơ hồ (tên chương đã duyệt, giữ nguyên ảnh gốc, quy ước hàng nghìn, xuất bản mới hay ghi đè, giữ cỡ chữ bảng `13 pt`).
+1. **Hỏi xác nhận dưới dạng đề xuất `(Recommended)` trước khi thực thi** *(không tự ý gen hoặc sửa file khi chưa có phản hồi)*:
+   - **Quy định trình bày:** chế độ (`do-an` / `tieu-luan`), cỡ chữ nội dung và bảng (`13 pt`), giãn dòng (`1.2x`), giãn đoạn (`before/after 3 pt`), quy ước hàng nghìn, giữ nguyên ảnh gốc / `Header/Footer` / `Section Breaks` / tên chương đã duyệt, xuất bản mới hay ghi đè.
+   - **Cấu trúc chương và đề mục:** hỏi báo cáo gồm những chương, đề mục nào *(nếu người dùng chưa có thì tạm thời bỏ qua)*.
+   - **Thông tin điền báo cáo hoặc nhận xét cần sửa:** thu thập thông tin hành chính cần điền (nếu tạo mới) hoặc yêu cầu cung cấp/xác nhận nhận xét trong `.docx` (`word/comments.xml`) và các vị trí cần điều chỉnh (nếu chỉnh sửa).
+2. **Khảo sát & đọc nhận xét:** kiểm tra toàn bộ comment nhúng (`word/comments.xml`) và tệp nhận xét đi kèm; **chọn lọc góp ý đúng về kỹ thuật, loại bỏ góp ý sai hoặc không phù hợp**.
 3. **Đồng bộ nguồn dữ liệu:** đối chiếu mã nguồn, script vẽ hình và notebook trước khi sửa số liệu/bảng/sơ đồ. Nếu hình hoặc bảng thay đổi số liệu thì **cập nhật đồng bộ script Python và cell notebook** liên quan.
 4. **Chỉnh sửa an toàn trên XML:** bảo toàn `<m:oMath>`, `<w:sdt>`, `Header/Footer`, `Section Breaks` và cỡ chữ bảng `13 pt`.
 5. **Kiểm định tự động & trực quan PDF:** chạy `audit_thesis.py --export-pdf` (kèm `--fix-layout` nếu cần chuẩn hóa `cantSplit/tblHeader/keepNext`), mở PDF hoặc render ảnh để kiểm tra:

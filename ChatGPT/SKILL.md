@@ -16,6 +16,18 @@ Hỗ trợ 2 chế độ trình bày chuẩn Học viện Công nghệ Bưu chí
 
 ---
 
+## 0. Cổng hỏi bắt buộc trước khi tạo hoặc chỉnh sửa báo cáo
+
+**KHÔNG được tạo mới, viết nội dung hay chỉnh sửa file `.docx` trước khi người dùng trả lời (hoặc xác nhận theo gợi ý mặc định).** Hỏi ngắn gọn dưới dạng **đề xuất `(Recommended)`** cho 3 nhóm sau:
+
+1. **Quy định trình bày:** chế độ (`do-an` / `tieu-luan`), cỡ chữ nội dung và bảng (mặc định **`13 pt`**), giãn dòng (`1.2x`), giãn đoạn (`before/after 3 pt`), kiểu đánh số hàng nghìn (`có chấm` hay `không chấm`), giữ nguyên tên chương đã duyệt / `Header/Footer` / `Section Breaks` / ảnh gốc, xuất tệp mới hay ghi đè.
+2. **Cấu trúc chương và đề mục:** xác nhận danh sách các chương, mục lớn sẽ có trong báo cáo *(nếu người dùng chưa có đề cương/cấu trúc thì tạm thời bỏ qua để dùng khung chuẩn 3 chương hoặc gợi ý sau)*.
+3. **Thông tin đầu vào / nhận xét cần sửa:**
+   - **Khi tạo mới:** thông tin hành chính (tên đề tài, Khoa/Bộ môn, nhóm, danh sách SV + MSV + lớp, GVHD, ngày giao/nộp, bảng từ viết tắt).
+   - **Khi chỉnh sửa `.docx` có sẵn:** xác nhận đọc toàn bộ nhận xét nhúng (`word/comments.xml`), tệp nhận xét đi kèm hoặc các vị trí cụ thể cần điều chỉnh.
+
+---
+
 ## 1. Dựng `.docx` mới từ Markdown (`scripts/build_report.py`)
 
 ```bash
